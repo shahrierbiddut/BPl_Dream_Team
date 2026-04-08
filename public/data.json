@@ -1,0 +1,121 @@
+[{
+        "PlayerName": "Virat Kohli",
+        "PlayerCountry": "India",
+        "PlayerType": "Batsman",
+        "Rating": 95,
+        "BattingStyle": "Right-hand bat",
+        "BowlingStyle": "Right-arm medium",
+        "Price": 1500000,
+        "PlayerImg": "https://i.ibb.co.com/1YsXZHd6/images.webp"
+    },
+    {
+        "PlayerName": "Babar Azam",
+        "PlayerCountry": "Pakistan",
+        "PlayerType": "Batsman",
+        "Rating": 92,
+        "BattingStyle": "Right-hand bat",
+        "BowlingStyle": "Right-arm offbreak",
+        "Price": 1400000,
+        "PlayerImg": "https://i.ibb.co.com/8nPsx6kZ/568-camedia.png"
+    },
+    {
+        "PlayerName": "Ben Stokes",
+        "PlayerCountry": "England",
+        "PlayerType": "All-rounder",
+        "Rating": 93,
+        "BattingStyle": "Left-hand bat",
+        "BowlingStyle": "Right-arm fast-medium",
+        "Price": 1550000,
+        "PlayerImg": "https://i.ibb.co.com/7cKHSFY/images-1.webp"
+    },
+    {
+        "PlayerName": "Kane Williamson",
+        "PlayerCountry": "New Zealand",
+        "PlayerType": "Batsman",
+        "Rating": 90,
+        "BattingStyle": "Right-hand bat",
+        "BowlingStyle": "Right-arm offbreak",
+        "Price": 1350000,
+        "PlayerImg": "https://i.ibb.co.com/r28MQ3s2/m7s0nuo-kane-williamson-625x300-27-March-25.webp"
+    },
+    {
+        "PlayerName": "Rashid Khan",
+        "PlayerCountry": "Afghanistan",
+        "PlayerType": "Bowler",
+        "Rating": 94,
+        "BattingStyle": "Right-hand bat",
+        "BowlingStyle": "Right-arm legbreak googly",
+        "Price": 1450000,
+        "PlayerImg": "https://i.ibb.co.com/35r2ZVVk/images.webp"
+    },
+    {
+        "PlayerName": "Joe Root",
+        "PlayerCountry": "England",
+        "PlayerType": "Batsman",
+        "Rating": 91,
+        "BattingStyle": "Right-hand bat",
+        "BowlingStyle": "Right-arm offbreak",
+        "Price": 1380000,
+        "PlayerImg": "https://i.ibb.co.com/7JB5m32q/images-1.webp"
+    },
+    {
+        "PlayerName": "Steve Smith",
+        "PlayerCountry": "Australia",
+        "PlayerType": "Batsman",
+        "Rating": 93,
+        "BattingStyle": "Right-hand bat",
+        "BowlingStyle": "Right-arm legbreak",
+        "Price": 1420000,
+        "PlayerImg": "https://i.ibb.co.com/NdRbwsZK/21e63a70-f359-11ef-9e61-71ee71f26eb1.jpg"
+    },
+    {
+        "PlayerName": "David Warner",
+        "PlayerCountry": "Australia",
+        "PlayerType": "Batsman",
+        "Rating": 89,
+        "BattingStyle": "Left-hand bat",
+        "BowlingStyle": "Right-arm legbreak",
+        "Price": 1300000,
+        "PlayerImg": "https://i.ibb.co.com/MDVWZDnF/383166-6.webp"
+    },
+    {
+        "PlayerName": "Shakib Al Hasan",
+        "PlayerCountry": "Bangladesh",
+        "PlayerType": "All-rounder",
+        "Rating": 92,
+        "BattingStyle": "Left-hand bat",
+        "BowlingStyle": "Slow left-arm orthodox",
+        "Price": 1480000,
+        "PlayerImg": "https://i.ibb.co.com/1GnKhnyh/images.webp"
+    },
+    {
+        "PlayerName": "Jasprit Bumrah",
+        "PlayerCountry": "India",
+        "PlayerType": "Bowler",
+        "Rating": 94,
+        "BattingStyle": "Right-hand bat",
+        "BowlingStyle": "Right-arm fast",
+        "Price": 1500000,
+        "PlayerImg": "https://i.ibb.co.com/gZM4Yx2W/licensed-image.webp"
+    },
+    {
+        "PlayerName": "Trent Boult",
+        "PlayerCountry": "New Zealand",
+        "PlayerType": "Bowler",
+        "Rating": 91,
+        "BattingStyle": "Right-hand bat",
+        "BowlingStyle": "Left-arm fast-medium",
+        "Price": 1370000,
+        "PlayerImg": "https://i.ibb.co.com/ycFSc2DB/2018-02-03-22-23-14-AUSv-NZL-T20-AUS-innings-SCG-39533156665.jpg"
+    },
+    {
+        "PlayerName": "Jos Buttler",
+        "PlayerCountry": "England",
+        "PlayerType": "Wicketkeeper-Batsman",
+        "Rating": 90,
+        "BattingStyle": "Right-hand bat",
+        "BowlingStyle": "N/A",
+        "Price": 1390000,
+        "PlayerImg": "https://i.ibb.co.com/tpBK1J2h/images-1.webp"
+    }
+]
