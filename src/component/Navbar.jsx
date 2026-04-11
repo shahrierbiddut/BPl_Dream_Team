@@ -5,7 +5,7 @@ import logo from "../../assets/Logo.png";
 
 const Navbar = () => {
   return (
-    <div className="navbar bg-base-100 shadow-sm px-4 md:px-8 container mx-auto">
+    <div className="navbar bg-base-100 shadow-md px-4 md:px-8 fixed top-0 left-0 right-0 w-full z-50">
       <div className="flex-1 flex items-center gap-4 pl-10">
         <img src={logo} alt="Logo" className="w-10 h-10" />
         <a className="btn btn-ghost normal-case text-xl">Dream Team</a>
